@@ -1,0 +1,14 @@
+{
+  "name": "quiver-icon-directory-reference",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "bun validate.ts",
+    "test": "bun test contract.test.ts"
+  },
+  "dependencies": {
+    "saxes": "6.0.0",
+    "zod": "4.6.7"
+  }
+}

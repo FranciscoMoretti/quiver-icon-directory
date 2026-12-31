@@ -1,0 +1,23 @@
+{
+  "book-open": "open-book",
+  "braces": "code",
+  "circle-alert": "warning",
+  "circle-check": "check-circle",
+  "circle-pause": "pause-circle",
+  "circle-slash": "prohibited",
+  "circle-x": "close-circle",
+  "ellipsis": "more",
+  "file-spreadsheet": "table",
+  "file-text": "text-file",
+  "list-filter": "filter",
+  "list-todo": "checklist-box",
+  "loader-circle": "spinner",
+  "log-in": "enter",
+  "log-out": "exit",
+  "message-square": "chat",
+  "plus": "add",
+  "refresh-cw": "refresh",
+  "trash-2": "trash",
+  "video": "video-camera",
+  "x": "close"
+}

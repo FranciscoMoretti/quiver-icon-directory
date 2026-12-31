@@ -1,0 +1,10 @@
+{
+  "id": "demo",
+  "revision": "r1",
+  "icons": {
+    "add": "<svg viewBox=\"0 0 24 24\"><path d=\"M12 5V19M5 12H19\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>",
+    "arrow-up": "<svg viewBox=\"0 0 24 24\"><path d=\"M12 20V4M5 11L12 4L19 11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>",
+    "search": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><circle cx=\"10\" cy=\"10\" r=\"6\"/><path d=\"M14.5 14.5L20 20\"/></svg>"
+  },
+  "aliases": { "plus": "add" }
+}
